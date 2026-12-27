@@ -1,4 +1,4 @@
-The icons in tech-stack.svg come from skill-icons (https://github.com/tandpfun/skill-icons).
+The icons in built-with.svg and built-with-narrow.svg come from skill-icons (https://github.com/tandpfun/skill-icons).
 Lettering in the SVG files is outlined from Syne, Onest and JetBrains Mono, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
 
 --- skill-icons ---
