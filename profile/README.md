@@ -1,63 +1,9 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/header.svg" alt="CrawlerNest" width="100%" />
-
-**One warehouse for global university rankings from QS, THE and ARWU, with the limits of the data stated.**
-
 <p>
-  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-sources.svg" alt="Sources: QS, THE, ARWU" />
-  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-data.svg" alt="Data: traceable" />
-  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-crawling.svg" alt="Crawling: polite" />
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/header-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/header.svg" alt="CrawlerNest. One warehouse for global university rankings from QS, THE and ARWU, with the limits of the data stated. Sources: QS, THE, ARWU. Data: traceable. Crawling: polite." width="100%" align="top"></picture></a>
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/about-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/about.svg" alt="CrawlerNest builds data infrastructure for university rankings: crawling the major ranking sources, resolving them to canonical institutions, and serving the result with its sources, coverage and confidence made explicit rather than hidden." width="100%" align="top"></picture></a>
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/data-flow-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/data-flow.svg" alt="How data flows: Ranking sources: QS, THE, ARWU; Crawl: rate-limited ingestion; Resolve: canonical institutions; Warehouse: staging to PostgreSQL; Serve: REST API and web platform" width="100%" align="top"></picture></a>
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/what-we-work-on-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/what-we-work-on.svg" alt="What we work on. Data pipelines: Multi-source ranking ingestion, entity resolution, staging to warehouse. Analytics: Cross-source comparison, rank movement, data quality diagnostics. Modelling: Explainable models over published ranking indicators. Web platform: Browsing, comparing and saving universities." width="100%" align="top"></picture></a>
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/principles-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/principles.svg" alt="Principles. Honest data: A missing rank is reported as our gap, not hidden. Estimates are labelled as estimates. Reproducible: Every number can be traced back to the source and edition it came from. Polite crawling: We respect each source&#x27;s terms and rate limits. Ranking data belongs to its publishers." width="100%" align="top"></picture></a>
+<a href="https://github.com/CrawlerNest"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/built-with-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/built-with.svg" alt="Built with Python, PostgreSQL, Linux and Git" width="100%" align="top"></picture></a>
+<a href="https://github.com/heinricitorgau"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/footer-narrow.svg"><img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/footer.svg" alt="Maintained by Kao, En-Tsai, @heinricitorgau on GitHub" width="100%" align="top"></picture></a>
 </p>
-
-</div>
-
----
-
-### About
-
-CrawlerNest builds data infrastructure for university rankings: crawling the major ranking sources, resolving them to canonical institutions, and serving the result with its **sources, coverage and confidence made explicit** rather than hidden.
-
-### How data flows
-
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#f5f1eb", "primaryTextColor": "#0f0d0b", "primaryBorderColor": "#0f0d0b", "lineColor": "#b14420"}}}%%
-flowchart LR
-    A["Ranking sources<br/>QS · THE · ARWU"] --> B["Crawl<br/>rate-limited ingestion"]
-    B --> C["Resolve<br/>canonical institutions"]
-    C --> D["Warehouse<br/>staging → PostgreSQL"]
-    D --> E["Serve<br/>REST API · web platform"]
-```
-
-### What we work on
-
-| Area | Focus |
-|---|---|
-| **Data pipelines** | Multi-source ranking ingestion, entity resolution, staging to warehouse |
-| **Analytics** | Cross-source comparison, rank movement, data quality diagnostics |
-| **Modelling** | Explainable models over published ranking indicators |
-| **Web platform** | Browsing, comparing and saving universities |
-
-### Principles
-
-| Principle | What it means |
-|---|---|
-| **Honest data** | A missing rank is reported as our gap, not hidden. Estimates are labelled as estimates. |
-| **Reproducible** | Every number can be traced back to the source and edition it came from. |
-| **Polite crawling** | We respect each source's terms and rate limits. Ranking data belongs to its publishers. |
-
-### Built with
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/tech-stack.svg" alt="Python, PostgreSQL, Linux, Git" />
-</p>
-
----
-
-<div align="center">
-
-Maintained by **Kao, En-Tsai** · [@heinricitorgau](https://github.com/heinricitorgau)
-
-<img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/footer.svg" alt="" width="100%" />
-
-</div>
