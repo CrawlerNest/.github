@@ -14,44 +14,42 @@
 
 ---
 
-### 🪺 About
+### About
 
 CrawlerNest builds data infrastructure for university rankings: crawling the major ranking sources, resolving them to canonical institutions, and serving the result with its **sources, coverage and confidence made explicit** rather than hidden.
 
-### 🔄 How data flows
+### How data flows
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#f5f1eb", "primaryTextColor": "#0f0d0b", "primaryBorderColor": "#0f0d0b", "lineColor": "#b14420"}}}%%
 flowchart LR
-    A["🌐 Ranking sources<br/>QS · THE · ARWU"] --> B["🕷️ Crawl<br/>rate-limited ingestion"]
-    B --> C["🧩 Resolve<br/>canonical institutions"]
-    C --> D["🗄️ Warehouse<br/>staging → PostgreSQL"]
-    D --> E["📊 Serve<br/>REST API · web platform"]
+    A["Ranking sources<br/>QS · THE · ARWU"] --> B["Crawl<br/>rate-limited ingestion"]
+    B --> C["Resolve<br/>canonical institutions"]
+    C --> D["Warehouse<br/>staging → PostgreSQL"]
+    D --> E["Serve<br/>REST API · web platform"]
 ```
 
-### 🛠️ What we work on
+### What we work on
 
-| | Area | Focus |
-|:-:|---|---|
-| 🕷️ | **Data pipelines** | Multi-source ranking ingestion, entity resolution, staging to warehouse |
-| 📈 | **Analytics** | Cross-source comparison, rank movement, data quality diagnostics |
-| 🧠 | **Modelling** | Explainable models over published ranking indicators |
-| 🖥️ | **Web platform** | Browsing, comparing and saving universities |
+| Area | Focus |
+|---|---|
+| **Data pipelines** | Multi-source ranking ingestion, entity resolution, staging to warehouse |
+| **Analytics** | Cross-source comparison, rank movement, data quality diagnostics |
+| **Modelling** | Explainable models over published ranking indicators |
+| **Web platform** | Browsing, comparing and saving universities |
 
-### 🧭 Principles
+### Principles
 
-> [!NOTE]
-> **Honest data.** A missing rank is reported as our gap, not hidden. Estimates are labelled as estimates.
+| Principle | What it means |
+|---|---|
+| **Honest data** | A missing rank is reported as our gap, not hidden. Estimates are labelled as estimates. |
+| **Reproducible** | Every number can be traced back to the source and edition it came from. |
+| **Polite crawling** | We respect each source's terms and rate limits. Ranking data belongs to its publishers. |
 
-> [!TIP]
-> **Reproducible.** Every number can be traced back to the source and edition it came from.
-
-> [!IMPORTANT]
-> **Polite crawling.** We respect each source's terms and rate limits. Ranking data belongs to its publishers.
-
-### ⚙️ Built with
+### Built with
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/tech-stack.svg" alt="Tech stack" />
+  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/tech-stack.svg" alt="Python, PostgreSQL, Linux, Git" />
 </p>
 
 ---
