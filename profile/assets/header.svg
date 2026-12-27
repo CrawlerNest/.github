@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200" role="img" aria-label="CrawlerNest: One warehouse for global university rankings">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient></defs>
+  <path d="M0 0L0 120Q213.5 160 427 130T854 155L854 0Z" fill="url(#g)" opacity="0.4">
+    <animate attributeName="d" dur="20s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" values="M0 0L0 120Q213.5 160 427 130T854 155L854 0Z;M0 0L0 145Q213.5 160 427 140T854 130L854 0Z;M0 0L0 165Q213.5 135 427 165T854 130L854 0Z;M0 0L0 120Q213.5 160 427 130T854 155L854 0Z"/>
+  </path>
+  <path d="M0 0L0 135Q213.5 180 427 150T854 160L854 0Z" fill="url(#g)" opacity="0.4">
+    <animate attributeName="d" dur="20s" begin="-10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" values="M0 0L0 135Q213.5 180 427 150T854 160L854 0Z;M0 0L0 150Q213.5 120 427 120T854 140L854 0Z;M0 0L0 145Q213.5 125 427 150T854 165L854 0Z;M0 0L0 135Q213.5 180 427 150T854 160L854 0Z"/>
+  </path>
+  <g fill="#fff" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="427" y="76" font-size="64" font-weight="700">CrawlerNest</text>
+    <text x="427" y="120" font-size="18" font-weight="500">One warehouse for global university rankings</text>
+  </g>
+</svg>

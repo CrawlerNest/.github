@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=CrawlerNest&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=One%20warehouse%20for%20global%20university%20rankings&descAlignY=60&descSize=18" alt="CrawlerNest" width="100%" />
+<img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/header.svg" alt="CrawlerNest" width="100%" />
 
 **One warehouse for global university rankings from QS, THE and ARWU, with the limits of the data stated.**
 
 <p>
-  <img src="https://img.shields.io/badge/sources-QS%20%C2%B7%20THE%20%C2%B7%20ARWU-2c5364?style=for-the-badge" alt="Sources: QS, THE, ARWU" />
-  <img src="https://img.shields.io/badge/data-traceable-203a43?style=for-the-badge" alt="Data: traceable" />
-  <img src="https://img.shields.io/badge/crawling-polite-0f2027?style=for-the-badge" alt="Crawling: polite" />
+  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-sources.svg" alt="Sources: QS, THE, ARWU" />
+  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-data.svg" alt="Data: traceable" />
+  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/badge-crawling.svg" alt="Crawling: polite" />
 </p>
 
 </div>
@@ -51,7 +51,7 @@ flowchart LR
 ### ⚙️ Built with
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,linux,git&theme=dark" alt="Tech stack" />
+  <img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/tech-stack.svg" alt="Tech stack" />
 </p>
 
 ---
@@ -60,6 +60,6 @@ flowchart LR
 
 Maintained by **Kao, En-Tsai** · [@heinricitorgau](https://github.com/heinricitorgau)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/CrawlerNest/.github/main/profile/assets/footer.svg" alt="" width="100%" />
 
 </div>
